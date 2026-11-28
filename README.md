@@ -6,6 +6,8 @@
 
 A supplier scorecard built in Excel that rates five suppliers on delivery, quality, cost and compliance, and turns those ratings into a clear verdict on each relationship. It runs on a real dataset of 777 purchase orders rather than sample figures.
 
+![Supplier performance scorecard](scorecard.png)
+
 ## The data
 The figures come from the Procurement KPI Analysis Dataset on Kaggle: 777 purchase orders across five suppliers, placed between 2022 and 2024. The raw orders sit on the Data tab, and every number in the scorecard is calculated from them with live formulas, so the whole sheet recalculates if the underlying data changes.
 
